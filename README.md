@@ -22,7 +22,7 @@ Some of my projects:
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Mars Rover Pics](https://github.com/federicocapucci/mars-rover-pics) · [demo](https://mars-rover-pics.netlify.app/) | Search photos taken by the Mars rovers | JavaScript |
+| [Mars Rover Pics](https://github.com/federicocapucci/mars-rover-pics) · [demo](https://mars-rover-pics.netlify.app/) | Search photos taken by the Mars rovers | React |
 | [QuizApp](https://github.com/federicocapucci/QuizApp) · [demo](https://fc-quizapp.netlify.app/) | Trivia with random questions | Angular |
 | [CurrencyExchange](https://github.com/federicocapucci/CurrencyExchange) · [demo](https://fc-currencyconvert.netlify.app/) | Currency converter using an external API | Angular |
 | [EmployeesApp](https://github.com/federicocapucci/EmployeesApp) · [demo](https://fc-adb-employees.netlify.app/) | Add and edit employees | Angular Material |
